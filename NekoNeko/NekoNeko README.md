@@ -4,8 +4,8 @@ NekoNeko is a SwiftUI app for browsing catgirl images and sorting them into a co
 
 ## Images
 
-![](sort.png)
-![](gallery.png)
+![](screenshots/sort.png)
+![](screenshots/gallery.png)
 
 ## Purpose
 
